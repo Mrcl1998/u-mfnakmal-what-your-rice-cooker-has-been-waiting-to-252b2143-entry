@@ -13,6 +13,9 @@ import os
 
 LINE = "You measure the water with your finger, ignore the line I printed inside, and then ask me why it's mushy."
 
+# The gate allows 1-140 characters; keep the line inside it by construction.
+assert 1 <= len(LINE) <= 140, "entry line must be 1-140 characters"
+
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
